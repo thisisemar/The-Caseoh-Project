@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    width: 800px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 40px 0 40px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    align-content: center;
+}
+
+header h1 {
+    font-weight: 200;
+}
+
+header a {
+    text-decoration: none;
+    color: black;
+}
+
+header a:hover {
+    transition: 0.3s;
+    color: #e6bc40;
+}
+
+.caseoh-tron {
+    background-image: url(imgs/caseoh-pic2.webp);
+    height: 200px;
+}
+
+.caseoh-tron h2 {
+     color: #000000;
+    font-family: 'Ruda', sans-serif;
+    font-size: 70px;
+    font-weight: 900;
+    margin: 0px;
+    padding-top: 10px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card {
+    width: 300;
+    height: 350px;
+}
+
+.card p {
+    width: 250px;
+    margin-top: 10px;
+}
+
+.card-pic {
+    background-image: url("imgs/CaseOh1.jpg");
+}
+
+article {
+    width: 600px;
+    margin-top: 50px;
+    align-content: center;
+    font-size: larger;
+    margin-left: 100px;
+}
+
+.article-title {
+    margin-bottom: 50px;
+    width: 400px;
+}
+
+.p-one {
+    margin-bottom: 20px;
+}
+
+.p-one p {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+footer {
+    display: inline-block;
+    padding: 20px;
+}
+
+footer a {
+    text-decoration: none;
+    color: black;
+    align-content: center;
+}
+
+footer a:hover {
+    transition: 0.3s;
+    color: #e6bc40;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+button {
+    border-style: none;
+    padding: 5px 10px;
+    background-color: #e6bc40;
+    color: rgb(0, 0, 0);
+    margin-top: 10px;
+
+}
+
+
+
+
+
+
+
+
+
+
